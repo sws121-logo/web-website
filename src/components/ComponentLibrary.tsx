@@ -1,5 +1,5 @@
 import React from 'react';
-import { Plus, Layout, Type, Image, Button, List, Search, Menu, MapPin, Phone, Mail } from 'lucide-react';
+import { Plus, Layout, Type, Image, List, Search, Menu, MapPin, Phone, Mail, Square, ShoppingCart, Users, Star } from 'lucide-react';
 
 interface ComponentLibraryProps {
   onComponentAdd: (component: any) => void;
@@ -37,7 +37,7 @@ const ComponentLibrary: React.FC<ComponentLibraryProps> = ({ onComponentAdd }) =
     {
       name: 'Interactive',
       components: [
-        { id: 'button', name: 'Button', icon: Button, description: 'Call-to-action' },
+        { id: 'button', name: 'Button', icon: Square, description: 'Call-to-action' },
         { id: 'form', name: 'Contact Form', icon: Mail, description: 'Contact form' },
         { id: 'search', name: 'Search Bar', icon: Search, description: 'Search input' },
         { id: 'newsletter', name: 'Newsletter', icon: Mail, description: 'Email signup' },
@@ -48,15 +48,15 @@ const ComponentLibrary: React.FC<ComponentLibraryProps> = ({ onComponentAdd }) =
       components: [
         { id: 'product-card', name: 'Product Card', icon: Image, description: 'Product display' },
         { id: 'product-grid', name: 'Product Grid', icon: Layout, description: 'Product listing' },
-        { id: 'cart', name: 'Shopping Cart', icon: Button, description: 'Cart widget' },
+        { id: 'cart', name: 'Shopping Cart', icon: ShoppingCart, description: 'Cart widget' },
         { id: 'checkout', name: 'Checkout Form', icon: List, description: 'Purchase form' },
       ]
     },
     {
       name: 'Business',
       components: [
-        { id: 'testimonial', name: 'Testimonials', icon: Type, description: 'Customer reviews' },
-        { id: 'team', name: 'Team Section', icon: Image, description: 'Team members' },
+        { id: 'testimonial', name: 'Testimonials', icon: Star, description: 'Customer reviews' },
+        { id: 'team', name: 'Team Section', icon: Users, description: 'Team members' },
         { id: 'services', name: 'Services', icon: List, description: 'Service listing' },
         { id: 'contact', name: 'Contact Info', icon: Phone, description: 'Contact details' },
       ]
