@@ -1,6 +1,6 @@
 import React from 'react';
 import { WebsiteConfig } from '../types';
-import { Palette, Type, Layout, Spacing } from 'lucide-react';
+import { Palette, Type, Layout, Eye } from 'lucide-react';
 
 interface DesignPanelProps {
   config: WebsiteConfig;
@@ -235,7 +235,7 @@ const DesignPanel: React.FC<DesignPanelProps> = ({ config, onConfigUpdate }) => 
       {/* Preview */}
       <div className="space-y-4">
         <div className="flex items-center space-x-2">
-          <Spacing size={18} className="text-gray-600" />
+          <Eye size={18} className="text-gray-600" />
           <h4 className="font-semibold text-gray-900">Preview</h4>
         </div>
         
